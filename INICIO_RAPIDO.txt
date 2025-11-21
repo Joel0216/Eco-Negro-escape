@@ -1,0 +1,96 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                         ECO NEGRO                                ║
+║                    Juego de Plataformas                          ║
+║                      Flutter / Dart                              ║
+╚══════════════════════════════════════════════════════════════════╝
+
+🚀 INICIO RÁPIDO (3 PASOS)
+═══════════════════════════════════════════════════════════════════
+
+1. INSTALAR DEPENDENCIAS
+   ─────────────────────
+   cd eco_negro_escape
+   flutter pub get
+
+2. EJECUTAR EL JUEGO
+   ─────────────────
+   flutter run
+
+3. JUGAR
+   ─────────────────
+   • Botones ← → (abajo izquierda) = Mover
+   • Botón ↑ (abajo derecha) = Saltar
+   • Orientación: HORIZONTAL
+
+═══════════════════════════════════════════════════════════════════
+
+📱 COMPILAR APK (ANDROID)
+   flutter build apk --release
+   → APK en: build/app/outputs/flutter-apk/app-release.apk
+
+═══════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTACIÓN COMPLETA
+   • README.md              → Documentación principal
+   • INSTRUCCIONES.md       → Guía detallada
+   • CONTROLES_VISUALES.md  → Guía de controles
+   • MECANICAS.md           → Documentación técnica
+   • RESUMEN_PROYECTO.md    → Resumen ejecutivo
+   • INDICE_DOCUMENTACION.md → Índice de docs
+
+═══════════════════════════════════════════════════════════════════
+
+🎮 CARACTERÍSTICAS
+   ✓ 10 Niveles únicos
+   ✓ 9 Tipos de trampas
+   ✓ Físicas precisas
+   ✓ Controles táctiles optimizados
+   ✓ Estilo pixel art oscuro
+   ✓ Sin dependencias externas (no usa Flame)
+
+═══════════════════════════════════════════════════════════════════
+
+🔧 COMANDOS ÚTILES
+   flutter analyze          → Verificar código
+   flutter test            → Ejecutar tests
+   flutter clean           → Limpiar proyecto
+   flutter doctor          → Ver estado del sistema
+
+═══════════════════════════════════════════════════════════════════
+
+📊 ESTRUCTURA DEL PROYECTO
+   lib/
+   ├── main.dart                 # Entrada principal
+   ├── constants.dart            # Constantes
+   ├── models/                   # Modelos de datos
+   │   ├── player.dart
+   │   ├── trap.dart
+   │   ├── tile.dart
+   │   └── level_data.dart
+   ├── game/
+   │   └── game_engine.dart      # Motor del juego
+   ├── screens/
+   │   ├── menu_screen.dart
+   │   └── game_screen.dart
+   └── widgets/
+       ├── game_painter.dart
+       └── game_controls.dart
+
+═══════════════════════════════════════════════════════════════════
+
+✅ ESTADO: COMPLETO Y FUNCIONAL
+   • Código: 11 archivos Dart
+   • Documentación: 6 archivos
+   • Tests: Incluidos
+   • Análisis: Sin errores
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 PRÓXIMOS PASOS
+   1. Ejecuta: flutter run
+   2. Completa el Nivel 1 (tutorial)
+   3. ¡Escapa del Eco Negro!
+
+═══════════════════════════════════════════════════════════════════
+
+¡Buena suerte, Sujeto 7! 🎮
